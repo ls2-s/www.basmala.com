@@ -1,0 +1,124 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>𝑀𝑦 ℎ𝑒𝑎𝑟𝑡 𝐵𝑎𝑠𝑚𝑎𝑙𝑎  "𝑍♡𝐵"🥺♡ꨁღ</title>
+  <style>
+    * { margin: 0; padding: 0; box-sizing: border-box; }
+    body { font-family: 'Tahoma', sans-serif; color: white; height: 100vh; overflow: hidden; }
+
+    .bg {
+      position: fixed; top: 0; left: 0; width: 100%; height: 100%;
+      background: radial-gradient(circle at 20% 30%, #ff002e, transparent 30%),
+                  radial-gradient(circle at 80% 20%, #ffffff, transparent 40%),
+                  radial-gradient(circle at 50% 90%, #000000, transparent 45%),
+                  linear-gradient(135deg, #ff002e, #000000, #ffffff);
+      background-size: 250% 250%;
+      animation: smoothMove 12s infinite alternate ease-in-out;
+      z-index: -1;
+    }
+    @keyframes smoothMove { 0% { background-position: 0% 0%; } 50% { background-position: 100% 50%; } 100% { background-position: 0% 100%; } }
+
+    .container { height: 100vh; display: flex; flex-direction: column; justify-content: center; align-items: center; text-align: center; padding: 20px; }
+
+    h1 { font-size: 3rem; margin-bottom: 15px; }
+    p { font-size: 1.3rem; max-width: 650px; line-height: 1.7; }
+
+    #loveBtn { margin-top: 40px; padding: 16px 40px; font-size: 1.6rem; border: none; border-radius: 18px;
+               background: #ff1744; color: white; font-weight: bold; cursor: pointer;
+               box-shadow: 0 0 18px rgba(255,0,80,0.7); z-index: 5; }
+
+    .fade { animation: fadeIn 3s ease forwards; opacity: 0; }
+    @keyframes fadeIn { to { opacity: 1; } }
+
+    .star { position: fixed; width: 2px; height: 2px; background: white; border-radius: 50%; opacity: 0.8; animation: twinkle 2s infinite alternate; }
+    @keyframes twinkle { 0% { opacity: 0.2; transform: scale(0.5); } 100% { opacity: 1; transform: scale(1); } }
+
+    .message { position: fixed; top: 50%; left: 50%; transform: translate(-50%, -50%);
+               font-size: 3rem; color: #ff0033; font-weight: bold;
+               text-shadow: 0 0 15px #ff77b4, 0 0 30px #ff2f80;
+               opacity: 0; transition: opacity 1s ease, transform 1s ease; z-index: 10; pointer-events: none; }
+  </style>
+</head>
+<body>
+
+  <div class="bg"></div>
+
+  <div class="container fade">
+    <h1>𝑀𝑌 𝐻𝑒𝑎𝑟𝑡 𝐵𝑎𝑠𝑚𝑎𝑙𝑎 "♕𝑍&𝐵♕" ♡</h1>
+    <p>. کْلَ سِـنِهّـ وٌشُـهّـر وٌأّسِـبًوٌعٌ وٌيِّوٌمً وٌسِـأّعٌهّـ وٌدٍقُيِّقُهّـ وٌثًـأّنِيِّهّـ 😂❤💋💋 وٌآنِتٌيَ مًعٌآيَآ يَ حًبًيَبًتٌيَ حًبًکْکْکْ يَ بًوٌثًتٌيَيَيَ🐒🎀🙂
+ومعاك الدنيا كلها بقت أحلى من أي حلم، وانتِ السبب في ابتسامتي طول الوقت 😍
+انتِي السبب اللي بخليني أضحك حتى لو الدنيا ضيقة 😂💖"
+
+"معاكِي الدنيا كلها بتضحكلي، وانتِ ملكة ضحك قلبي 👑💋"ومعاك الدنيا كلها بقت أحلى وأغلى من أي حلم" حبكك ي بوثتييي🥺😍🌚"🐒🎀💖." </p>
+    <button id="loveBtn">بحبك</button>
+  </div>
+
+
+
+
+  <div id="message" class="message">وانا كمان ي حبيبتيي ❤</div>
+
+  <script>
+    setInterval(() => { createMatrixHeart(); }, 150);
+
+    function createMatrixHeart() {
+      const chars = ["💖", "✨", "Z", "B"];
+      const h = document.createElement("div");
+      h.innerHTML = chars[Math.floor(Math.random() * chars.length)];
+      h.style.position = "fixed";
+      h.style.top = "-30px";
+      h.style.left = Math.random() * window.innerWidth + "px";
+      h.style.fontSize = (18 + Math.random() * 28) + "px";
+      h.style.fontWeight = "bold";
+      h.style.color = "white";
+      h.style.textShadow = "0 0 12px #ff77b4, 0 0 25px #ff2f80";
+      h.style.opacity = 0.95;
+      h.style.animation = "matrixFall 4.5s linear forwards";
+      document.body.appendChild(h);
+      setTimeout(() => h.remove(), 5000);
+    }
+
+    const s2 = document.createElement("style");
+    s2.innerHTML = `@keyframes matrixFall {0% { transform: translateY(0) rotate(0); opacity: 1; }100% { transform: translateY(100vh) rotate(360deg); opacity: 0; }}`;
+    document.head.appendChild(s2);
+
+    for(let i=0;i<80;i++){
+      const star = document.createElement('div');
+      star.className='star';
+      star.style.top=Math.random()*window.innerHeight+'px';
+      star.style.left=Math.random()*window.innerWidth+'px';
+      star.style.width=(1+Math.random()*2)+'px';
+      star.style.height=star.style.width;
+      document.body.appendChild(star);
+    }
+
+    document.getElementById('loveBtn').addEventListener('click', () => {
+      const msg = document.getElementById('message');
+      msg.style.opacity = 1;
+      msg.style.transform = 'translate(-50%, -50%) scale(1.2)';
+      for(let i=0;i<50;i++){
+        const heart = document.createElement('div');
+        const shapes = ['💖','🌹','✨','❤'];
+        heart.innerHTML = shapes[Math.floor(Math.random()*shapes.length)];
+        heart.style.position = 'fixed';
+        heart.style.top = '50%';
+        heart.style.left = '50%';
+        heart.style.fontSize = (14 + Math.random()*30)+'px';
+        heart.style.transform = `translate(-50%, -50%) rotate(${Math.random()*360}deg)`;
+        heart.style.color = ['#ff0033','#ffffff','#ff77b4','#ffb6c1'][Math.floor(Math.random()*4)];
+        heart.style.opacity = 0.9;
+        heart.style.animation = `popHeart ${1+Math.random()*2}s ease-out forwards`;
+        document.body.appendChild(heart);
+        setTimeout(() => heart.remove(), 3000);
+      }
+    });
+
+    const s3 = document.createElement('style');
+    s3.innerHTML = `@keyframes popHeart {0% { transform: translate(-50%, -50%) scale(0); opacity: 0; }50% { transform: translate(-50%, -50%) scale(1.2); opacity: 1; }100% { transform: translate(-50%, -150%) scale(1); opacity: 0; }}`;
+    document.head.appendChild(s3);
+  </script>
+
+</body>
+</html>
